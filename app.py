@@ -1,7 +1,7 @@
 import json
 import os
 import time
-from flask import Flask, redirect, render_template, Response, request, g
+from flask import Flask, redirect, render_template, Response, request, g, send_from_directory
 from logger_config import setup_logger, log_request_lifecycle
 
 # Initialize the Flask application
@@ -45,11 +45,12 @@ def apply_headers_and_log(response):
     # 7. Content Security Policy in Enforcement Mode (High Severity Lighthouse Best Practice)
     csp_directives = [
         "default-src 'self'",
-        "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdn.jsdelivr.net",
+        "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdn.jsdelivr.net https://challenges.cloudflare.com",
         "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net",
         "font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net data:",
         "img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com",
-        "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.google.com data: blob:",
+        "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.google.com https://devopsvaultx-contact-api.sachinthokal1799.workers.dev data: blob:",
+        "frame-src https://challenges.cloudflare.com",
         "object-src 'none'",
         "frame-ancestors 'none'",
         "base-uri 'self'",
@@ -69,6 +70,10 @@ def index():
 @app.route('/contact/')
 def contact():
     return render_template('contact.html')
+
+@app.route('/favicon.ico')
+def favicon():
+    return send_from_directory(os.path.join(BASE_DIR, 'static', 'favicon'), 'favicon.ico')
 
 # About Page
 @app.route('/about/')
