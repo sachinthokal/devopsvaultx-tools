@@ -9,24 +9,22 @@
     <title>Contact DevOpsVaultX | Support &amp; Tool Suggestions</title>
     
     <!-- Meta Descriptions & Search Engine Directives (Strictly < 155 chars) -->
-    <meta name="description" content="Contact the DevOpsVaultX team. Suggest new developer utilities, report issues, or collaborate on open-source DevOps tooling.">
-    <meta name="keywords" content="contact devopsvaultx, request devops tool, report bug, developer support, feature request">
+    <meta name="description" content="Contact the DevOpsVaultX team. Suggest new developer utilities, report issues, or share your feedback. We would love to hear from you.">
+    <meta name="keywords" content="Contact DevOpsVaultX, developer tools support, tool suggestions, report issues, DevOpsVaultX support">
     <meta name="author" content="DevOpsVaultX">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="theme-color" content="#03050a">
     <meta name="color-scheme" content="dark">
     
     <!-- Canonical URL -->
-    
-<link rel="canonical" href="https://www.devopsvaultx.com/contact/">
-
+    https://www.devopsvaultx.com/contact/
     
     <!-- Open Graph (OG) Meta Tags for Social Graph Sharing -->
     <meta property="og:site_name" content="DevOpsVaultX">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Contact DevOpsVaultX | Support &amp; Tool Suggestions">
-    <meta property="og:description" content="Submit new tool requests, report bugs, or get in touch with the DevOpsVaultX engineering team.">
+    <meta property="og:description" content="Have a question, suggestion, or issue? Contact the DevOpsVaultX team.">
     <meta property="og:url" content="https://www.devopsvaultx.com/contact/">
     <meta property="og:image" content="https://www.devopsvaultx.com/static/images/og-image.webp">
     <meta property="og:image:width" content="1200">
@@ -38,8 +36,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@devopsvaultx">
     <meta name="twitter:creator" content="@devopsvaultx">
-    <meta name="twitter:title" content="Contact DevOpsVaultX | Support &amp; Tool Suggestions">
-    <meta name="twitter:description" content="Submit new tool requests, report bugs, or get in touch with the DevOpsVaultX engineering team.">
+    <meta name="twitter:title" content="Contact DevOpsVaultX">
+    <meta name="twitter:description" content="Contact DevOpsVaultX for support, feedback, and tool suggestions.">
     <meta name="twitter:image" content="https://www.devopsvaultx.com/static/images/og-image.webp">
     <meta name="twitter:image:alt" content="DevOpsVaultX - Online Tools Hub">
     
@@ -185,229 +183,477 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ContactPage",
-      "@id": "https://www.devopsvaultx.com/contact/#webpage",
-      "name": "Contact DevOpsVaultX",
-      "url": "https://www.devopsvaultx.com/contact/",
-      "description": "Contact the DevOpsVaultX team for developer tool suggestions and support.",
-      "breadcrumb": {
-        "@id": "https://www.devopsvaultx.com/contact/#breadcrumb"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.devopsvaultx.com/contact/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.devopsvaultx.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Contact",
-          "item": "https://www.devopsvaultx.com/contact/"
-        }
-      ]
-    }
-  ]
+  "@type": "ContactPage",
+  "name": "Contact DevOpsVaultX",
+  "url": "https://www.devopsvaultx.com/contact/",
+  "description": "Contact DevOpsVaultX for support, feedback, and tool suggestions.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "DevOpsVaultX",
+    "url": "https://www.devopsvaultx.com/"
+  }
 }
 </script>
 
     
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+        async
+        defer></script>
+
 <style>
-    .terminal-container {
-        width: 100%;
-        margin-top: 1.5rem;
-        background: rgba(5, 8, 16, 0.65);
-        border: 1px solid var(--panel-border);
-        border-radius: 12px;
-        overflow: hidden;
+/* =========================================
+   DEVOPSVaultX CONTACT PAGE
+========================================= */
+
+.dv-contact-page,
+.dv-contact-page * {
+    box-sizing: border-box;
+}
+
+.dv-contact-page {
+    --dv-primary: #6366f1;
+    --dv-primary-hover: #4f46e5;
+    --dv-text: #e5e7eb;
+    --dv-muted: #9ca3af;
+    --dv-border: rgba(148, 163, 184, 0.2);
+    --dv-panel: rgba(15, 23, 42, 0.82);
+
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+    color: var(--dv-text);
+    overflow-wrap: break-word;
+}
+
+/* Hero */
+
+.dv-contact-hero {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 38px;
+}
+
+.dv-contact-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    border: 1px solid rgba(99, 102, 241, 0.35);
+    border-radius: 30px;
+    background: rgba(99, 102, 241, 0.1);
+    color: #a5b4fc;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.dv-contact-hero h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    line-height: 1.2;
+    margin: 0 0 16px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.dv-contact-hero h1 span {
+    color: #818cf8;
+}
+
+.dv-contact-hero p {
+    color: var(--dv-muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Main layout */
+
+.dv-contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+/* Panels */
+
+.dv-contact-panel {
+    min-width: 0;
+    padding: 28px;
+    border: 1px solid var(--dv-border);
+    border-radius: 18px;
+    background: var(--dv-panel);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.dv-contact-panel h2 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+    color: #f8fafc;
+}
+
+.dv-contact-panel > p {
+    color: var(--dv-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 0 24px;
+}
+
+/* Contact information */
+
+.dv-contact-info-list {
+    display: grid;
+    gap: 16px;
+}
+
+.dv-contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px;
+    border: 1px solid var(--dv-border);
+    border-radius: 12px;
+    background: rgba(30, 41, 59, 0.42);
+    min-width: 0;
+}
+
+.dv-contact-info-icon {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgba(99, 102, 241, 0.15);
+    font-size: 19px;
+}
+
+.dv-contact-info-item h3 {
+    font-size: 14px;
+    color: #f1f5f9;
+    margin: 0 0 5px;
+}
+
+.dv-contact-info-item p {
+    font-size: 13px;
+    color: var(--dv-muted);
+    line-height: 1.6;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.dv-contact-note {
+    margin-top: 22px;
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(99, 102, 241, 0.08);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    color: #c7d2fe;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Form */
+
+.dv-contact-form {
+    width: 100%;
+    min-width: 0;
+}
+
+.dv-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.dv-form-group {
+    min-width: 0;
+    margin-bottom: 18px;
+}
+
+.dv-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #e2e8f0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.dv-form-group label span {
+    color: #f87171;
+}
+
+.dv-form-group input,
+.dv-form-group textarea,
+.dv-form-group select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    border-radius: 10px;
+    background: rgba(2, 6, 23, 0.48);
+    color: #f8fafc;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.5;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dv-form-group input {
+    min-height: 46px;
+}
+
+.dv-form-group textarea {
+    min-height: 145px;
+    resize: vertical;
+}
+
+.dv-form-group input::placeholder,
+.dv-form-group textarea::placeholder {
+    color: #64748b;
+}
+
+.dv-form-group input:focus,
+.dv-form-group textarea:focus,
+.dv-form-group select:focus {
+    border-color: var(--dv-primary);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.dv-form-group input:focus-visible,
+.dv-form-group textarea:focus-visible {
+    outline: none;
+}
+
+/* Turnstile */
+
+.dv-captcha-section {
+    width: 100%;
+    min-width: 0;
+    margin: 4px 0 20px;
+}
+
+.dv-captcha-section label {
+    display: block;
+    color: #e2e8f0;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.dv-turnstile-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    min-height: 66px;
+    overflow: visible;
+}
+
+.dv-turnstile-wrapper .cf-turnstile {
+    max-width: 100%;
+}
+
+/* Submit */
+
+.dv-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 49px;
+    padding: 13px 20px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--dv-primary);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.dv-submit-btn:hover:not(:disabled) {
+    background: var(--dv-primary-hover);
+    transform: translateY(-1px);
+}
+
+.dv-submit-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Status messages */
+
+.dv-form-status {
+    display: none;
+    padding: 13px 15px;
+    margin: 0 0 18px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.dv-form-status.success {
+    display: block;
+    color: #bbf7d0;
+    background: rgba(22, 163, 74, 0.12);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.dv-form-status.error {
+    display: block;
+    color: #fecaca;
+    background: rgba(220, 38, 38, 0.12);
+    border: 1px solid rgba(248, 113, 113, 0.3);
+}
+
+.dv-form-footer {
+    margin-top: 14px;
+    color: var(--dv-muted);
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Honeypot - hidden from real users */
+
+.dv-honeypot {
+    position: absolute !important;
+    left: -10000px !important;
+    top: auto !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+    .dv-contact-page {
+        padding: 28px 18px 50px;
     }
 
-    .terminal-header {
-        background: rgba(255, 255, 255, 0.03);
-        border-bottom: 1px solid var(--panel-border);
-        padding: 0.75rem 1.25rem;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
+    .dv-contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
     }
 
-    .terminal-dots {
-        display: flex;
-        gap: 0.4rem;
+    .dv-contact-panel {
+        padding: 25px;
     }
 
-    .dot {
-        width: 10px;
-        height: 10px;
-        border-radius: 50%;
+    .dv-contact-info-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .dot-r { background: #ff5f56; }
-    .dot-y { background: #ffbd2e; }
-    .dot-g { background: #27c93f; }
+    .dv-contact-note {
+        margin-top: 18px;
+    }
+}
 
-    .terminal-title-tag {
-        font-size: 0.75rem;
-        text-transform: uppercase;
-        letter-spacing: 1.5px;
-        color: var(--text-muted);
-        font-weight: 700;
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+    .dv-contact-page {
+        padding: 22px 14px 40px;
     }
 
-    .terminal-body {
-        padding: 2rem;
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
+    .dv-contact-hero {
+        margin-bottom: 26px;
     }
 
-    @media (min-width: 992px) {
-        .terminal-body {
-            grid-template-columns: 1.2fr 1.8fr;
-            align-items: stretch;
-        }
+    .dv-contact-hero h1 {
+        font-size: 30px;
+        letter-spacing: -0.5px;
     }
 
-    @media (max-width: 576px) {
-        .terminal-body {
-            padding: 1.25rem;
-            gap: 1.75rem;
-        }
+    .dv-contact-hero p {
+        font-size: 14px;
+        line-height: 1.7;
     }
 
-    .contact-title {
-        font-size: clamp(1.4rem, 4vw, 1.8rem);
-        font-weight: 800;
-        margin-bottom: 1rem;
-        color: var(--text-main);
+    .dv-contact-panel {
+        padding: 19px 16px;
+        border-radius: 14px;
     }
 
-    .contact-text {
-        color: var(--text-muted);
-        font-size: 0.9rem;
-        line-height: 1.6;
-        margin-bottom: 1.25rem;
+    .dv-contact-panel h2 {
+        font-size: 20px;
     }
 
-    .terminal-form {
-        display: flex;
-        flex-direction: column;
-        gap: 1.25rem;
+    .dv-contact-info-list {
+        grid-template-columns: minmax(0, 1fr);
     }
 
-    .form-row {
-        display: flex;
-        flex-direction: column;
-        gap: 0.5rem;
-        position: relative;
+    .dv-form-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
     }
 
-    .terminal-label {
-        font-size: 0.8rem;
-        font-weight: 700;
-        color: var(--primary);
-        letter-spacing: 1px;
-        text-transform: uppercase;
+    .dv-form-group {
+        margin-bottom: 16px;
     }
 
-    .terminal-input {
-        width: 100%;
-        background: rgba(0, 0, 0, 0.4) !important;
-        border: 1px solid var(--panel-border) !important;
-        color: var(--text-main) !important;
-        padding: 0.75rem 1rem 0.75rem 2.5rem;
-        border-radius: 8px;
-        font-family: inherit;
-        font-size: 0.9rem;
-        transition: all 0.3s ease;
-        outline: none;
+    .dv-form-group input,
+    .dv-form-group textarea {
+        font-size: 16px;
     }
 
-    .terminal-textarea {
-        padding: 1rem !important;
-        resize: vertical;
-        min-height: 120px;
+    .dv-turnstile-wrapper {
+        justify-content: center;
+        overflow: visible;
     }
 
-    .terminal-input:focus {
-        border-color: var(--primary) !important;
-        box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15) !important;
+    .dv-submit-btn {
+        min-height: 48px;
+    }
+}
+
+/* Small mobile screens */
+
+@media (max-width: 360px) {
+    .dv-contact-page {
+        padding-left: 10px;
+        padding-right: 10px;
     }
 
-    .input-icon-wrapper {
-        position: relative;
-        width: 100%;
+    .dv-contact-panel {
+        padding: 16px 12px;
     }
 
-    .input-inner-icon {
-        position: absolute;
-        left: 1rem;
-        top: 50%;
-        transform: translateY(-50%);
-        color: var(--text-muted);
-        font-size: 0.9rem;
-        pointer-events: none;
+    .dv-contact-hero h1 {
+        font-size: 27px;
     }
+}
 
-    .turnstile-wrapper {
-        display: flex;
-        justify-content: flex-start;
-        overflow: hidden;
-        min-height: 65px;
-    }
+/* Reduced motion */
 
-    .form-status {
-        display: none;
-        padding: 0.85rem 1rem;
-        border-radius: 8px;
-        font-size: 0.85rem;
-        line-height: 1.5;
-        margin-top: 0.25rem;
+@media (prefers-reduced-motion: reduce) {
+    .dv-contact-page *,
+    .dv-contact-page *::before,
+    .dv-contact-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
     }
-
-    .form-status.success {
-        display: block;
-        color: #10b981;
-        background: rgba(16, 185, 129, 0.10);
-        border: 1px solid rgba(16, 185, 129, 0.35);
-    }
-
-    .form-status.error {
-        display: block;
-        color: #ef4444;
-        background: rgba(239, 68, 68, 0.10);
-        border: 1px solid rgba(239, 68, 68, 0.35);
-    }
-
-    .form-status.info {
-        display: block;
-        color: var(--text-main);
-        background: rgba(99, 102, 241, 0.10);
-        border: 1px solid rgba(99, 102, 241, 0.25);
-    }
-
-    .contact-submit:disabled {
-        opacity: 0.65;
-        cursor: not-allowed;
-    }
-
-    .honeypot-field {
-        position: absolute !important;
-        left: -9999px !important;
-        width: 1px !important;
-        height: 1px !important;
-        overflow: hidden !important;
-    }
+}
 </style>
-
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
 </head>
 <body>
@@ -451,205 +697,261 @@
         <div class="container content-wrapper">
             
 
-<section class="hero-section" style="padding: clamp(1rem, 2.5vw, 1.5rem) 0 0.25rem;">
-    <div class="container text-center">
-        <div class="status-badge" style="margin-bottom: 0.5rem; padding: 0.25rem 0.75rem;">
-            <span class="status-dot"></span> Get In Touch
+<main class="dv-contact-page">
+
+    <!-- HERO -->
+    <section class="dv-contact-hero">
+
+        <div class="dv-contact-badge">
+            <span>●</span>
+            We're here to help
         </div>
 
-        <h1 class="hero-title" style="margin-bottom: 0.25rem; font-size: clamp(1.5rem, 3.5vw, 2.2rem); letter-spacing: -0.5px;">
-            Contact <span class="text-gradient">Us</span>
+        <h1>
+            Get in <span>Touch</span>
         </h1>
-    </div>
-</section>
 
-<div class="container" style="max-width: 1100px; margin-bottom: 2rem;">
+        <p>
+            Have a question, found an issue, or want to suggest a new tool?
+            Send us a message. We would love to hear from you.
+        </p>
 
-    <main class="terminal-container">
+    </section>
 
-        <div class="terminal-header">
-            <div class="terminal-dots">
-                <span class="dot dot-r"></span>
-                <span class="dot dot-y"></span>
-                <span class="dot dot-g"></span>
-            </div>
 
-            <div class="terminal-title-tag">contact_form.sh</div>
-            <div style="width: 42px;"></div>
-        </div>
+    <!-- MAIN GRID -->
+    <section class="dv-contact-grid">
 
-        <div class="terminal-body">
+        <!-- LEFT: CONTACT INFORMATION -->
+        <div class="dv-contact-panel">
 
-            <article style="display: flex; flex-direction: column; justify-content: center;">
+            <h2>Let's Connect</h2>
 
-                <h2 class="contact-title">⚡ Request. Report. Refine.</h2>
+            <p>
+                Your feedback helps us improve DevOpsVaultX and build
+                better free online tools for everyone.
+            </p>
 
-                <p class="contact-text">
-                    Have an idea for a new tool? Or did you find a bug in one of our generators?
-                    We would love to hear from you.
-                </p>
+            <div class="dv-contact-info-list">
 
-                <p class="contact-text">
-                    <strong>DevOpsVaultX</strong> is built to help you save time.
-                    Send us your feedback directly.
-                </p>
+                <div class="dv-contact-info-item">
 
-                <div style="background: rgba(99, 102, 241, 0.08); border: 1px solid rgba(99, 102, 241, 0.25); border-radius: 10px; padding: 0.85rem 1rem; margin: 0.5rem 0 1rem; display: flex; align-items: center; gap: 0.75rem;">
-
-                    <i class="fa-solid fa-envelope text-gradient"
-                       style="font-size: 1.25rem;"
-                       aria-hidden="true"></i>
+                    <div class="dv-contact-info-icon">✉️</div>
 
                     <div>
-                        <span style="display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-muted); font-weight: 700;">
-                            Direct Email Inbox
-                        </span>
-
-                        <a href="mailto:sachin.devops99@gmail.com?subject=DevOpsVaultX%20Feedback"
-                           style="color: var(--text-main); font-weight: 700; font-size: 0.88rem; text-decoration: underline;">
-                            sachin.devops99@gmail.com
-                        </a>
+                        <h3>Email Support</h3>
+                        <p>For questions, feedback and support enquiries.</p>
                     </div>
+
                 </div>
 
-                <div style="margin-top: 0.5rem;">
-                    <a href="/"
-                       class="premium-btn"
-                       style="width: 100%; max-width: 260px; justify-content: center; padding: 0.65rem; border-radius: 8px; font-size: 0.85rem;">
 
-                        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-                        Back to Dashboard
-                    </a>
+                <div class="dv-contact-info-item">
+
+                    <div class="dv-contact-info-icon">💡</div>
+
+                    <div>
+                        <h3>Suggest a Tool</h3>
+                        <p>Tell us which developer utility you would like to see.</p>
+                    </div>
+
                 </div>
 
-            </article>
 
-            <section id="form-wrapper">
+                <div class="dv-contact-info-item">
 
-                <form id="contactForm" class="terminal-form" novalidate>
+                    <div class="dv-contact-info-icon">🛠️</div>
 
-                    <div class="form-row">
-                        <label for="usr-name" class="terminal-label">Your Name</label>
-
-                        <div class="input-icon-wrapper">
-                            <i class="fa-solid fa-user input-inner-icon" aria-hidden="true"></i>
-
-                            <input
-                                type="text"
-                                id="usr-name"
-                                name="name"
-                                required
-                                maxlength="100"
-                                placeholder="John Doe"
-                                autocomplete="name"
-                                class="terminal-input">
-                        </div>
+                    <div>
+                        <h3>Report an Issue</h3>
+                        <p>Help us identify bugs and improve existing tools.</p>
                     </div>
 
-                    <div class="form-row">
-                        <label for="usr-email" class="terminal-label">Email Address</label>
+                </div>
 
-                        <div class="input-icon-wrapper">
-                            <i class="fa-solid fa-envelope input-inner-icon" aria-hidden="true"></i>
 
-                            <input
-                                type="email"
-                                id="usr-email"
-                                name="email"
-                                required
-                                maxlength="254"
-                                placeholder="name@example.com"
-                                autocomplete="email"
-                                class="terminal-input">
-                        </div>
+                <div class="dv-contact-info-item">
+
+                    <div class="dv-contact-info-icon">🌐</div>
+
+                    <div>
+                        <h3>Website</h3>
+                        <p>www.devopsvaultx.com</p>
                     </div>
 
-                    <div class="form-row">
-                        <label for="usr-subject" class="terminal-label">Subject</label>
+                </div>
 
-                        <div class="input-icon-wrapper">
-                            <i class="fa-solid fa-tag input-inner-icon" aria-hidden="true"></i>
+            </div>
 
-                            <input
-                                type="text"
-                                id="usr-subject"
-                                name="subject"
-                                required
-                                maxlength="200"
-                                placeholder="Tool suggestion / Feature request / Feedback"
-                                class="terminal-input">
-                        </div>
-                    </div>
 
-                    <div class="form-row">
-                        <label for="usr-msg" class="terminal-label">Your Message</label>
-
-                        <textarea
-                            id="usr-msg"
-                            name="message"
-                            required
-                            maxlength="5000"
-                            placeholder="Tell us about the tool you want..."
-                            class="terminal-input terminal-textarea"
-                            rows="4"></textarea>
-                    </div>
-
-                    <!-- Honeypot: Keep empty -->
-                    <div class="honeypot-field" aria-hidden="true">
-                        <label for="contact-website">Website</label>
-                        <input
-                            type="text"
-                            id="contact-website"
-                            name="website"
-                            tabindex="-1"
-                            autocomplete="off">
-                    </div>
-
-                    <!-- Cloudflare Turnstile -->
-                    <div class="form-row">
-                        <label class="terminal-label">Security Verification</label>
-
-                        <div class="turnstile-wrapper">
-                            <div
-                                class="cf-turnstile"
-                                data-sitekey="0x4AAAAAAG_pvURWAjlVCAw3"
-                                data-callback="onTurnstileSuccess"
-                                data-expired-callback="onTurnstileExpired"
-                                data-error-callback="onTurnstileError"
-                                data-theme="auto">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div
-                        id="formStatus"
-                        class="form-status"
-                        role="status"
-                        aria-live="polite">
-                    </div>
-
-                    <div style="margin-top: 0.25rem;">
-
-                        <button
-                            type="submit"
-                            id="contactSubmit"
-                            class="premium-btn primary-btn contact-submit"
-                            style="width: 100%; justify-content: center; padding: 0.75rem; border-radius: 8px; font-size: 0.9rem; font-weight: 700;">
-
-                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
-                            Send Message
-
-                        </button>
-
-                    </div>
-
-                </form>
-
-            </section>
+            <div class="dv-contact-note">
+                <strong>Our commitment</strong><br>
+                We value every message. Please provide accurate details
+                so we can understand and respond to your enquiry.
+            </div>
 
         </div>
-    </main>
-</div>
+
+
+        <!-- RIGHT: CONTACT FORM -->
+        <div class="dv-contact-panel">
+
+            <h2>Send Us a Message</h2>
+
+            <p>
+                Fill in the details below and submit your enquiry.
+            </p>
+
+
+            <!-- Status message -->
+            <div
+                id="formStatus"
+                class="dv-form-status"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true">
+            </div>
+
+
+            <form
+                id="contactForm"
+                class="dv-contact-form"
+                novalidate>
+
+                <!-- Honeypot spam protection -->
+                <div class="dv-honeypot" aria-hidden="true">
+                    <label for="website">Leave this field empty</label>
+                    <input
+                        type="text"
+                        id="website"
+                        name="website"
+                        tabindex="-1"
+                        autocomplete="off">
+                </div>
+
+
+                <div class="dv-form-row">
+
+                    <div class="dv-form-group">
+
+                        <label for="usr-name">
+                            Your Name <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="usr-name"
+                            name="name"
+                            placeholder="Enter your name"
+                            maxlength="100"
+                            autocomplete="name"
+                            required>
+
+                    </div>
+
+
+                    <div class="dv-form-group">
+
+                        <label for="usr-email">
+                            Email Address <span>*</span>
+                        </label>
+
+                        <input
+                            type="email"
+                            id="usr-email"
+                            name="email"
+                            placeholder="you@example.com"
+                            maxlength="254"
+                            autocomplete="email"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+                <div class="dv-form-group">
+
+                    <label for="usr-subject">
+                        Subject <span>*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="usr-subject"
+                        name="subject"
+                        placeholder="What is your message about?"
+                        maxlength="150"
+                        required>
+
+                </div>
+
+
+                <div class="dv-form-group">
+
+                    <label for="usr-msg">
+                        Your Message <span>*</span>
+                    </label>
+
+                    <textarea
+                        id="usr-msg"
+                        name="message"
+                        placeholder="Write your message here..."
+                        maxlength="5000"
+                        required></textarea>
+
+                </div>
+
+
+                <!-- Cloudflare Turnstile -->
+                <div class="dv-captcha-section">
+
+                    <label>
+                        Security Verification <span>*</span>
+                    </label>
+
+                    <div class="dv-turnstile-wrapper">
+
+                        <div
+                            class="cf-turnstile"
+                            id="contactTurnstile"
+                            data-sitekey="0x4AAAAAAG_pvURWAjlVCAw3"
+                            data-size="normal"
+                            data-theme="auto"
+                            data-callback="onTurnstileSuccess"
+                            data-expired-callback="onTurnstileExpired"
+                            data-error-callback="onTurnstileError">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Submit button -->
+                <button
+                    type="submit"
+                    id="contactSubmitBtn"
+                    class="dv-submit-btn">
+
+                    <span id="submitBtnText">Send Message</span>
+                    <span id="submitBtnIcon">➜</span>
+
+                </button>
+
+
+                <div class="dv-form-footer">
+                    Your information is used only to process your enquiry.
+                    We do not display your submitted details publicly.
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
 
 
         </div>
@@ -816,263 +1118,259 @@
     const WORKER_API =
         "https://devopsvaultx-contact-api.sachinthokal1799.workers.dev/";
 
-    let turnstileToken = "";
+    const form = document.getElementById("contactForm");
+    const statusBox = document.getElementById("formStatus");
+    const submitButton = document.getElementById("contactSubmitBtn");
+    const submitText = document.getElementById("submitBtnText");
+    const submitIcon = document.getElementById("submitBtnIcon");
 
-    // Turnstile callbacks
+    if (!form || !statusBox || !submitButton) {
+        return;
+    }
+
+    let turnstileToken = "";
+    let isSubmitting = false;
+
+
+    // =====================================
+    // TURNSTILE CALLBACKS
+    // =====================================
+
     window.onTurnstileSuccess = function (token) {
-        turnstileToken = token;
+        turnstileToken = token || "";
+        clearStatus();
     };
+
 
     window.onTurnstileExpired = function () {
         turnstileToken = "";
-    };
 
-    window.onTurnstileError = function () {
-        turnstileToken = "";
         showStatus(
-            "Security verification failed. Please refresh the CAPTCHA and try again.",
-            "error"
+            "error",
+            "Security verification expired. Please complete the CAPTCHA again."
         );
     };
 
-    function showStatus(message, type) {
-        const status = document.getElementById("formStatus");
 
-        if (!status) return;
-
-        status.textContent = message;
-        status.className = "form-status " + type;
-    }
-
-    function resetTurnstile() {
+    window.onTurnstileError = function () {
         turnstileToken = "";
 
-        if (window.turnstile) {
-            window.turnstile.reset();
+        showStatus(
+            "error",
+            "Security verification could not be completed. Please refresh the page and try again."
+        );
+    };
+
+
+    // =====================================
+    // STATUS MESSAGES
+    // =====================================
+
+    function showStatus(type, message) {
+        statusBox.className = "dv-form-status " + type;
+        statusBox.textContent = message;
+        statusBox.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+        });
+    }
+
+
+    function clearStatus() {
+        statusBox.className = "dv-form-status";
+        statusBox.textContent = "";
+    }
+
+
+    // =====================================
+    // BUTTON STATE
+    // =====================================
+
+    function setLoading(loading) {
+        submitButton.disabled = loading;
+
+        if (loading) {
+            submitText.textContent = "Sending...";
+            submitIcon.textContent = "⏳";
+        } else {
+            submitText.textContent = "Send Message";
+            submitIcon.textContent = "➜";
         }
     }
 
-    document.addEventListener("DOMContentLoaded", function () {
 
-        const form = document.getElementById("contactForm");
+    // =====================================
+    // RESET CAPTCHA
+    // =====================================
 
-        if (!form) return;
+    function resetCaptcha() {
+        turnstileToken = "";
 
-        const submitBtn = document.getElementById("contactSubmit");
-
-        form.addEventListener("submit", async function (event) {
-
-            event.preventDefault();
-
-            // Browser form validation
-            if (!form.checkValidity()) {
-                form.reportValidity();
-                return;
+        if (window.turnstile) {
+            try {
+                window.turnstile.reset("#contactTurnstile");
+            } catch (error) {
+                console.warn("Turnstile reset:", error);
             }
+        }
+    }
 
-            const name = document.getElementById("usr-name").value.trim();
-            const email = document.getElementById("usr-email").value.trim();
-            const subject = document.getElementById("usr-subject").value.trim();
-            const message = document.getElementById("usr-msg").value.trim();
-            const website = document.getElementById("contact-website").value.trim();
 
-            // Client-side length validation
-            if (
-                !name || name.length > 100 ||
-                !email || email.length > 254 ||
-                !subject || subject.length > 200 ||
-                !message || message.length > 5000
-            ) {
-                showStatus(
-                    "Please check your form details and try again.",
-                    "error"
-                );
-                return;
-            }
+    // =====================================
+    // FORM SUBMISSION
+    // =====================================
 
-            // Honeypot
-            if (website) {
-                showStatus(
-                    "Unable to process your submission.",
-                    "error"
-                );
-                return;
-            }
+    form.addEventListener("submit", async function (event) {
 
-            // Turnstile validation
-            if (!turnstileToken) {
-                showStatus(
-                    "Please complete the security verification first.",
-                    "error"
-                );
-                return;
-            }
+        event.preventDefault();
 
-            const originalBtnHTML = submitBtn.innerHTML;
+        if (isSubmitting) {
+            return;
+        }
 
-            submitBtn.disabled = true;
+        clearStatus();
 
-            submitBtn.innerHTML =
-                '<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Sending...';
+        // Browser validation
+        if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+        }
 
-            showStatus("Submitting your enquiry...", "info");
+        const name = document.getElementById("usr-name").value.trim();
+        const email = document.getElementById("usr-email").value.trim();
+        const subject = document.getElementById("usr-subject").value.trim();
+        const message = document.getElementById("usr-msg").value.trim();
+        const website = document.getElementById("website").value.trim();
+
+        // Basic field validation
+        if (!name || !email || !subject || !message) {
+            showStatus("error", "Please complete all required fields.");
+            return;
+        }
+
+        if (name.length > 100 ||
+            email.length > 254 ||
+            subject.length > 150 ||
+            message.length > 5000) {
+
+            showStatus("error", "One or more fields exceed the allowed length.");
+            return;
+        }
+
+        // Email validation
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(email)) {
+            showStatus("error", "Please enter a valid email address.");
+            document.getElementById("usr-email").focus();
+            return;
+        }
+
+        // CAPTCHA validation
+        if (!turnstileToken) {
+            showStatus(
+                "error",
+                "Please complete the Cloudflare security verification."
+            );
+            return;
+        }
+
+
+        const payload = {
+            name: name,
+            email: email,
+            subject: subject,
+            message: message,
+            token: turnstileToken,
+            website: website
+        };
+
+
+        isSubmitting = true;
+        setLoading(true);
+
+
+        const controller = new AbortController();
+
+        const timeoutId = setTimeout(function () {
+            controller.abort();
+        }, 25000);
+
+
+        try {
+
+            const response = await fetch(WORKER_API, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(payload),
+                signal: controller.signal
+            });
+
+
+            let result;
 
             try {
+                result = await response.json();
+            } catch (jsonError) {
+                throw new Error("Invalid response received from the server.");
+            }
 
-                const controller = new AbortController();
 
-                const timeout = setTimeout(function () {
-                    controller.abort();
-                }, 30000);
+            if (!response.ok || !result || result.success !== true) {
+                throw new Error(
+                    result && result.message
+                        ? result.message
+                        : "Unable to submit your message. Please try again."
+                );
+            }
 
-                let response;
 
-                try {
+            // Success
+            showStatus(
+                "success",
+                "Thank you! Your message has been submitted successfully. We appreciate your feedback."
+            );
 
-                    response = await fetch(WORKER_API, {
-                        method: "POST",
-                        headers: {
-                            "Content-Type": "application/json"
-                        },
-                        body: JSON.stringify({
-                            name: name,
-                            email: email,
-                            subject: subject,
-                            message: message,
-                            token: turnstileToken,
-                            website: website
-                        }),
-                        signal: controller.signal
-                    });
+            form.reset();
+            resetCaptcha();
 
-                } finally {
-                    clearTimeout(timeout);
-                }
+        } catch (error) {
 
-                let result;
+            console.error("Contact form error:", error);
 
-                try {
-                    result = await response.json();
-                } catch {
-                    throw new Error(
-                        "Invalid response from the submission server."
-                    );
-                }
+            if (error.name === "AbortError") {
 
-                if (!response.ok || !result.success) {
+                showStatus(
+                    "error",
+                    "The request timed out. Please check your connection and try again."
+                );
 
-                    throw new Error(
-                        result.error ||
-                        "Unable to submit your enquiry. Please try again."
-                    );
-                }
+            } else {
 
-                // Success only after confirmed Worker response
-                form.innerHTML = `
-                    <div style="
-                        display:flex;
-                        flex-direction:column;
-                        align-items:center;
-                        justify-content:center;
-                        min-height:300px;
-                        text-align:center;
-                        gap:1rem;
-                        animation:fadeIn 0.5s ease;
-                    ">
-
-                        <div style="
-                            width:60px;
-                            height:60px;
-                            background:rgba(16,185,129,0.1);
-                            border:1px solid #10b981;
-                            border-radius:50%;
-                            display:flex;
-                            justify-content:center;
-                            align-items:center;
-                            color:#10b981;
-                            font-size:1.5rem;
-                            box-shadow:0 0 15px rgba(16,185,129,0.2);
-                        ">
-                            <i class="fa-solid fa-circle-check"></i>
-                        </div>
-
-                        <h3 style="
-                            font-size:1.3rem;
-                            font-weight:700;
-                            color:var(--text-main);
-                        ">
-                            Message Sent Successfully!
-                        </h3>
-
-                        <p style="
-                            color:var(--text-muted);
-                            font-size:0.9rem;
-                            max-width:320px;
-                            line-height:1.6;
-                        ">
-                            Thank you for contacting DevOpsVaultX.
-                            Your enquiry has been received successfully.
-                            We will get back to you soon.
-                        </p>
-
-                        <a
-                            href="${window.location.pathname}"
-                            class="premium-btn"
-                            style="
-                                margin-top:0.5rem;
-                                font-size:0.85rem;
-                                padding:0.65rem 1.2rem;
-                                border-radius:8px;
-                            ">
-                            Send Another Message
-                        </a>
-
-                    </div>
-                `;
-
-            } catch (error) {
-
-                console.error("Contact form error:", error);
-
-                let errorMessage =
-                    error.message ||
-                    "Something went wrong. Please try again.";
-
-                if (error.name === "AbortError") {
-                    errorMessage =
-                        "Request timed out. Please check your connection and try again.";
-                }
-
-                showStatus(errorMessage, "error");
-
-                // A Turnstile token is single-use.
-                // Reset it before the next attempt.
-                resetTurnstile();
-
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = originalBtnHTML;
+                showStatus(
+                    "error",
+                    error.message || "Something went wrong. Please try again later."
+                );
 
             }
 
-        });
+            resetCaptcha();
+
+        } finally {
+
+            clearTimeout(timeoutId);
+
+            isSubmitting = false;
+            setLoading(false);
+
+        }
 
     });
 
 })();
 </script>
-
-<style>
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(8px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-</style>
 
 
 </body>
