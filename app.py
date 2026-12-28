@@ -98,13 +98,13 @@ def sitemap():
 # Search Engine Robots.txt
 @app.route('/robots.txt')
 def robots():
-    content = "User-agent: *\nAllow: /\nSitemap: https://www.devopsvaultx.com/sitemap.xml\n"
+    content = "User-agent: *\nAllow: /\nSitemap: https://tools.devopsvaultx.com/sitemap.xml\n"
     return Response(content, mimetype="text/plain")
 
 # Search Engine XML Sitemap
 @app.route('/sitemap.xml')
 def sitemap_xml():
-    base_url = "https://www.devopsvaultx.com"
+    base_url = "https://tools.devopsvaultx.com"
     pages = [
         {"loc": f"{base_url}/", "changefreq": "daily", "priority": "1.0"},
         {"loc": f"{base_url}/sitemap/", "changefreq": "weekly", "priority": "0.8"},

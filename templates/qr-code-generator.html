@@ -7,12 +7,12 @@
 {% block keywords %}free qr code generator, create qr code online, qr code maker, qr barcode creator, wifi qr code, link to qr, vaultx{% endblock %}
 
 {% block canonical %}
-<link rel="canonical" href="https://www.devopsvaultx.com/qr-code-generator/">
+<link rel="canonical" href="https://tools.devopsvaultx.com/qr-code-generator/">
 {% endblock %}
 
 {% block og_title %}Free QR Code Generator | Create Custom QR Codes Online{% endblock %}
 {% block og_description %}Generate custom QR codes instantly for links, text, emails, and WiFi. Free PNG download.{% endblock %}
-{% block og_url %}https://www.devopsvaultx.com/qr-code-generator/{% endblock %}
+{% block og_url %}https://tools.devopsvaultx.com/qr-code-generator/{% endblock %}
 
 {% block twitter_title %}Free QR Code Generator | DevOpsVaultX{% endblock %}
 {% block twitter_description %}Generate custom QR codes instantly for links, text, emails, and WiFi. Free PNG download.{% endblock %}
@@ -24,9 +24,9 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "@id": "https://www.devopsvaultx.com/qr-code-generator/#app",
+      "@id": "https://tools.devopsvaultx.com/qr-code-generator/#app",
       "name": "Free QR Code Generator",
-      "url": "https://www.devopsvaultx.com/qr-code-generator/",
+      "url": "https://tools.devopsvaultx.com/qr-code-generator/",
       "description": "Generate custom QR codes for websites, text, and WiFi with instant PNG download.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All (Web Browser)",
@@ -43,13 +43,13 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.devopsvaultx.com/"
+          "item": "https://tools.devopsvaultx.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "QR Code Generator",
-          "item": "https://www.devopsvaultx.com/qr-code-generator/"
+          "item": "https://tools.devopsvaultx.com/qr-code-generator/"
         }
       ]
     }
@@ -149,7 +149,7 @@
         <div class="glass-panel" style="padding: 1.75rem; border-radius: 12px;">
             <div class="form-group">
                 <label for="qrText" class="form-label">URL or Text Content</label>
-                <input type="text" id="qrText" class="styled-input" placeholder="e.g. https://www.yourwebsite.com" value="https://www.devopsvaultx.com" oninput="updateQRCode()">
+                <input type="text" id="qrText" class="styled-input" placeholder="e.g. https://www.yourwebsite.com" value="https://tools.devopsvaultx.com" oninput="updateQRCode()">
             </div>
 
             <div class="form-group">
@@ -193,7 +193,7 @@
     let qrcodeInstance = null;
 
     function updateQRCode() {
-        const text = document.getElementById('qrText').value.trim() || 'https://www.devopsvaultx.com';
+        const text = document.getElementById('qrText').value.trim() || 'https://tools.devopsvaultx.com';
         const darkColor = document.getElementById('qrDarkColor').value;
         const lightColor = document.getElementById('qrLightColor').value;
         const size = parseInt(document.getElementById('qrSize').value, 10);
